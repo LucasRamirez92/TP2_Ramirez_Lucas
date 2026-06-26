@@ -1,0 +1,271 @@
+    1  whoami
+    2  who
+    3  id
+    4  w
+    5  last
+    6  uname -a
+    7  cat /proc/cpuinfo
+    8  cat /proc/meminfo
+    9  cat /proc/partitions
+   10  free -h
+   11  df -h
+   12  lsb_release -a
+   13  lsblk
+   14  ps aux
+   15  top
+   16  history
+   17  ping google.com
+   18  firefox
+   19  ssh-keygen -t ed25519
+   20  ls -la
+   21  cd .ssh
+   22  ls
+   23  cat
+   24  ls
+   25  ls -la
+   26  cd .ssh
+   27  ls
+   28  cat id_ed25519.pub
+   29  fox
+   30  fox .
+   31  cd .ssh
+   32  ls
+   33  cat id_ed25519.pub
+   34  cd ..
+   35  fireFox
+   36  sudo apt intall fireFox
+   37  cd repogit
+   38  ls
+   39  cd repogit
+   40  fox .
+   41  firefox
+   42  cd repogit
+   43  ls
+   44  git clone git@github.com:LucasRamirez92/TP1_AySO_Ramirez_Lucas_Gabriel.git
+   45  cat /etc/os-release
+   46  man grep
+   47  grep osboxes_url/etc/os-reliase
+   48  grep <parametros>home_url/etc/os-reliase
+   49  whoami
+   50  echo "Tp_Arquitectura y SO"
+   51  git status
+   52  git init
+   53  git add /
+   54  git add .
+   55  git status
+   56  echo "dato_usuario.txt"
+   57  ls
+   58  cd TP1_AySO_Ramirez_Lucas_Gabriel/
+   59  LS
+   60  ls
+   61  echo "dato_usuario.txt"
+   62  git status
+   63  git init
+   64  git status
+   65  git add
+   66  git add .
+   67  git status
+   68  ls
+   69  ls -a
+   70  echo "osboxes-del-osboxes"
+   71  ls
+   72  echo usuario"osboxes-de-osboxes"
+   73  ls
+   74  ls -A
+   75  echo "lucas:osboxes-de-osboxes"
+   76  pws
+   77  pwd
+   78  git add .
+   79  git -m "Tp_arquitecturaYso"
+   80  git push
+   81  cat>"tp_ayso"
+   82  ls
+   83  git add .
+   84  git status
+   85  git -m "lucas:<osboxes-de-osboxes"
+   86  git push
+   87  git push -u origin main
+   88  git status
+   89  git commit -m "tp_arquitecturayso"
+   90  git push
+   91  git config --global user.email "lucasg.ramirezz@gmail.com"
+   92  git config --global user.name "LucasRamire92"
+   93  git status
+   94  git push
+   95  git commit -m ",,"
+   96  git push
+   97  echo "lucas:<osbox-del-osbox>"
+   98  cat>"lucas:<osbox-del-osbox>"
+   99  echo "Usuario=$(whomi)" > dato_usuario.txt
+  100  ls
+  101  cd dato_usuario.txt
+  102  ls
+  103  whoami
+  104  echo "Usuario=$(whoami)" > dato_usuario.txt
+  105  git add dato_usuario.txt
+  106  git commit -m "ADD: agregado 1er ejercicio sobre dato_usuario.txt"
+  107  git push
+  108  grep "model name"/proc/cpuinfo | head -n1 >> dato_usuarui.txt
+  109  grep -i "model name"/proc/cpuinfo | head -n1
+  110  lscp | grep "model name" | head -n1 >> dato_usuarui.txt
+  111  lscp | grep "model name" | head -n >> dato_usuario.txt 
+  112  grep "model name"/proc/cpuinfo | head -n1 >> dato_usuarui.txt
+  113  git add dato_usuario.txt
+  114  git commit -m "feat: anadiendo imformacion del CPU"
+  115  git add
+  116  git add .
+  117  git commit -m "feat: anadiendo imformacion del CPU"
+  118  git push
+  119  cat <<EOF >> README.md
+  120  Alumno: Lucas Gabriel Ramirez
+  121  Divicion: 114
+  122  Turno: manana
+  123  EOF
+  124  git status
+  125  git add .
+  126  git commit -m "ADD: anadiendo README y datos"
+  127  git push
+  128  mkdir -p material/{uni1,uni2,uni3} materia2/{uni1,uni2,uni3}
+  129  ls
+  130  \
+  131  tree
+  132  ls -R material materia2
+  133  echo "mkdir -p material/{uni1,uni2,uni3} materia2/{uni1,uni2,uni3}" > script_dir.sh
+  134  chmod +x script_dir.sh
+  135  git add script_dir.sh
+  136  git commit -m "ADD: Añadiendo script" [cite: 235, 236]
+  137  git push [cite: 237]
+  138  git add script_dir.sh
+  139  git commit -m "ADD: Añadiendo script"
+  140  git push
+  141  history -a
+  142  cp ~/.bash_history ./Historial_comandos_Ramirez.txt
+  143  git add .
+  144  git commit -m "ADD: Historial de comandos de Ramirez"
+  145  push
+  146  git push
+  147  echo "mkdir -p material/{uni1,uni2,uni3} materia2/{uni1,uni2,uni3}" > script_dir.sh
+  148  ls
+  149  chmod +x script_dir.sh
+  150  git add script_dir.sh
+  151  git commit -m "ADD: Añadiendo script"
+  152  git status
+  153  git commit -m "ADD: Anadiendo scripts"
+  154  git push
+  155  clear
+  156  ls
+  157  cd material
+  158  ls
+  159  cd ..
+  160  cd material 2
+  161  cd material2
+  162  cd materia2
+  163  ls
+  164  mkdir "repogit"
+  165  pwd
+  166  mkdir "repogit"
+  167  mkdir @
+  168  ls
+  169  cd repogit
+  170  ls
+  171  .
+  172  cd .
+  173  cd
+  174  ls
+  175  clear
+  176  mkdir "repogit"
+  177  git clone git@github.com:LucasRamirez92/TP1_AySO_Ramirez_LucasGabriel.git
+  178  cd repogit
+  179  git clone git@github.com:LucasRamirez92/TP1_AySO_Ramirez_LucasGabriel.git
+  180  ls
+  181  cd TP1_AySO_Ramirez_LucasGabriel/
+  182  cat/etc/os-release
+  183  cat /etc/os-reliase
+  184  cat /etc/release
+  185  ls
+  186  car /etc/os-release
+  187  sudo car /etc/os-reliase
+  188  car /etc/os-release
+  189  sudo apt install ucommon-utils
+  190  cat /etc/os-release
+  191  man grep
+  192  grep HOME_URL/etc/os-release
+  193  grep home_url/etc/os-release
+  194  grep <paremetros> Home_url/etc/os-release
+  195  whomi
+  196  whoami
+  197  echo "Usuario=$(whoami)" > datos_usuario.txt
+  198  ls
+  199  git add .
+  200  git status
+  201  git commit -m "ADD: agregado 1er ejercicio sobre dato_usuario.txt"
+  202  git push
+  203  gep "model name" /proc/cpuinfo | head -n1 >> dato_usuario.txt 
+  204  grep "model name" /proc/cpuinfo | head -n1 >> dato_usuario.txt
+  205  git add .
+  206  git commit -m "feat:Anadiendo informacion CPU"
+  207  git push
+  208  cat <<EOF >> README.md
+  209  Alumno: Lucas Ramirez
+  210  Division: 114
+  211  turno: M
+  212  EOF
+  213  git add .
+  214  git commit -m "ADD: Anadiendo README y datos"
+  215  git push
+  216  mkdir -p material/{uni1,uni2,uni3} material2/{uni1,uni2,uni3}
+  217  ls
+  218  mkdir -p material/{uni1,uni2,uni3} material2/{uni1,uni2,uni3} > script_dir.sh
+  219  ls
+  220  chmd +x script_dir.sh
+  221  sudo apt install <deb name>
+  222  sudo apt install <script_dir.sh>
+  223  chmod +x script_dir.sh
+  224  git add .
+  225  git commit -m "ADD: poniendo Scrip
+  226  git commit -m "ADD: poniendo Scrip
+  227  git commit -m "ADD: Anadiendo Script"
+  228  git push
+  229  history -a
+  230  .bash_history
+  231  cp ~/.bash_history ./Historial_comandos_Ramirez.txt
+  232  git add .
+  233  git commit -m "ADD: Historial de comandos de Ramirez"
+  234  git push
+  235  firefox
+  236  kate
+  237  cd repogit
+  238  tree
+  239  ls
+  240  cd TP1_AySO_Ramirez_LucasGabriel/
+  241  LS
+  242  ls -l
+  243  tree
+  244  cd material
+  245  ls
+  246  cd material2
+  247  cd .
+  248  cd ..
+  249  tree
+  250  cat dato_usuario.txt
+  251  three
+  252  tree
+  253  firefox
+  254  cd TP2_Ramirez_Lucas
+  255  ls -l
+  256  /home/osboxes/Desktop/TP2_Ramirez_Lucas 
+  257  cd Desktop/
+  258  ls -l
+  259  cd TP2_Ramirez_Lucas/
+  260  git clone https://github.com/LucasRamirez92/TP2_Ramirez_Lucas.git
+  261  git status
+  262  cd
+  263  git clone https://github.com/LucasRamirez92/TP2_Ramirez_Lucas.git
+  264  ls -l
+  265  cd TP2_Ramirez_Lucas/
+  266  sudo pvs > pvs.txt
+  267  ls -l
+  268  sudo vgs > vgs.txt
+  269  sudo lvs > lvs.txt
+  270  hitory > historial_lvm.txt
+  271  history > historial_lvm.txt
